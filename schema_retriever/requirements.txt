@@ -1,0 +1,6 @@
+huggingface-hub
+numpy
+sqlglot
+torch
+tqdm
+transformers>=4.57

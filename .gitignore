@@ -1,0 +1,29 @@
+# Local datasets and database files
+datasets/
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated schema-retrieval and generation outputs
+schema_retriever/data/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Model/checkpoint artifacts
+checkpoints/
+models/
+*.pt
+*.pth
+*.safetensors
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
